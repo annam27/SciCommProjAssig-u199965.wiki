@@ -13,5 +13,5 @@ plt.show()
 Both coefficients are saved until the end of the practice to compare then the different solutions with the original data. In fact, the error or cost function will be given by Mean Squared Error: 
 
 
-![image](https://github.com/annam27/SciCommProjAssig-u199965/assets/92887280/5a921583-a0d2-40d9-af45-97f93d182ded)
+![image](https://github.com/annam27/SciCommProjAssig-u199965/assets/92887280/ce82c58a-2c7f-4003-bb43-9e353d059304)
  
