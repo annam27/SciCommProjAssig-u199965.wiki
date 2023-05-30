@@ -1,0 +1,22 @@
+To generate the algorithm, we first define in parts the classes and functions that will be used together in it.
+
+- Class Individual
+To start with, a class named Individual is needed, since we emulate the parameters to be optimized into a genotype. This class will also contain other attributes like its fitness, which will determine the quality of the solution/ Individual/genotype (all of them referring to the values of a and b). 
+To call the class Individual, instances might be created: 
+```
+solution1 = Individual(ngenes =2, genotype = [], boundslow = [-5,-5], boundshigh = [5,5], fitness = 0)
+```
+We use in the whole practice 2 genes because there are 2 coefficients. This class creates randomly a genotype. For the fitness attribute, we will create another function to assign its value. 
+
+- Assign_fitness function: 
+This function calculates the MSE based on the initial data defined. With the MSE, the fitness is obtained, which is the inverse. Then, with this value, it is assigned to the fitness Individual's attribute. 
+
+- Mutate function:
+Next, define a mutation function that applies a Gaussian mutation: for each gene in an individual's genotype, with probability p_mut the value can be changed by adding a random number drawn from a normal distribution centered on 0 and with standard deviation  𝜎
+
+- Select function:
+Given an array of fitness values, not necessarily in order, selects one of the fitnesses according to "fitness-proportional selection":
+This implicates that the probability to choose an individual to reproduce is proportional to its fitness value taking into account the other fitness values of the population.  
+
+- Mate function: 
+Simulates the crossover ot two genotypes. The genotypes of the children are determined according to the method of simulated binary crossover
