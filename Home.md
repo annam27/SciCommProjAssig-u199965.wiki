@@ -7,4 +7,4 @@ For this, the code presents two parts:
 
 
 
-Please point at "Wiki Pages" (here on the right), e.g. you can address the reader to [Creation of observations](https://github.com/annam27/SciCommProjAssig-u199965.wiki.git), [Functions implemented ](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Analysis-structure) , [My Canonical Genetic Algorithm ](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Result-Figures) or [Result Figures] ()
+Please point at "Wiki Pages" (here on the right), e.g. you can address the reader to [Creation of observations](https://github.com/annam27/SciCommProjAssig-u199965.wiki/Creation-of-observations), [Functions implemented ](https://github.com/annam27/SciCommProjAssig-u199965.wiki.git) , [My Canonical Genetic Algorithm ](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Result-Figures) or [Result Figures] ()
